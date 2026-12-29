@@ -19,6 +19,7 @@ Dataset, collection tool and controlled experiment for kgateway's nightly contro
 | `data/nightly/kgateway_nightly_jobs.csv` | Conclusion, duration and failed steps of every job of every nightly run from 23 July 2026 (`.github/collect_jobs.py`) |
 | `data/nightly/kgateway_nightly_loadtest_failures.csv` | For each failed load-test job: failed Go tests and test-framework error messages (`.github/failed_tests.py`) |
 | `analysis/seip/` | Analysis and figure scripts for the ICSE 2027 SEIP paper, including an E-divisive implementation |
+| `analysis/seip/injected-slowdowns/` | Injected-slowdown study: how often static limits, relative gates and E-divisive catch slowdowns of known size |
 | `README.md` | This file |
 | `LICENSE-CODE` | Apache License 2.0 for the code |
 | `.zenodo.json` | Metadata used by Zenodo when the repository is archived |
