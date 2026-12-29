@@ -1,0 +1,2 @@
+main teardown_time_s 5000 raised 2026-08-15 from 2026-08-13 drop
+alarms: 1

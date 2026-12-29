@@ -1,0 +1,13 @@
+all 3.00 | static 20% 2% net 18% d1 | k=1.5 100% 26% net 74% d1 | k=2 98% 13% net 85% d1 | k=3 46% 8% net 37% d2 | E-div .05 82% 3% net 79% d3 | E-div .01 71% 1% net 71% d3 | k=1.5 x3 73% 0% net 73% d4
+controller 3.00 | k=1.5 100% 3% net 97% d1 | k=2 99% 0% net 99% d1 | k=3 23% 0% net 23% d2 | E-div .05 99% 6% net 94% d3 | E-div .01 96% 2% net 94% d3 | k=1.5 x3 87% 0% net 87% d3
+setup 3.00 | static 33% 0% net 33% d1 | k=1.5 100% 9% net 91% d1 | k=2 98% 7% net 91% d1 | k=3 39% 7% net 32% d2 | E-div .05 81% 1% net 80% d3 | E-div .01 76% 0% net 76% d3 | k=1.5 x3 76% 0% net 76% d4
+teardown 3.00 | static 8% 4% net 4% d4 | k=1.5 100% 58% net 42% d1 | k=2 98% 28% net 70% d2 | k=3 68% 15% net 53% d2 | E-div .05 71% 3% net 68% d3 | E-div .01 50% 0% net 50% d4 | k=1.5 x3 62% 0% net 62% d4
+
+3.00 static 18% (0% to 42%) chance 2% (0% to 5%)
+3.00 k=1.5 74% (56% to 90%) chance 26% (10% to 43%)
+3.00 k=2 85% (73% to 95%) chance 13% (3% to 25%)
+3.00 k=3 37% (27% to 48%) chance 8% (1% to 18%)
+3.00 E-div .05 79% (63% to 92%) chance 3% (0% to 6%)
+3.00 E-div .01 71% (53% to 86%) chance 1% (0% to 2%)
+3.00 k=1.5 x3 73% (61% to 84%) chance 0% (0% to 0%)
+3.00 E-div .01 minus k=1.5 -3% (-14% to 8%) | chance diff -25% (-43% to -9%) | E.01-x3 -3% (-14% to 7%)

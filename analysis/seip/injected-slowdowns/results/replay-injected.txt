@@ -1,0 +1,515 @@
+seed=20261222 FULL main setup_time_s 1000 sig=0.05 n=89
+seed=20261222 FULL main setup_time_s 1000 sig=0.01 n=89
+seed=20261222 ONLINE main setup_time_s 5000 sig=0.05 reported=2026-09-11 at=2026-08-29
+seed=20261222 ONLINE main setup_time_s 5000 sig=0.05 reported=2026-09-15 at=2026-08-12
+seed=20261222 FULL main setup_time_s 5000 sig=0.05 n=89
+seed=20261222 FULL main setup_time_s 5000 sig=0.01 n=89
+seed=20261222 ONLINE main teardown_time_s 1000 sig=0.05 reported=2026-09-11 at=2026-08-09
+seed=20261222 ONLINE main teardown_time_s 1000 sig=0.05 reported=2026-10-17 at=2026-08-12
+seed=20261222 FULL main teardown_time_s 1000 sig=0.05 n=89 2026-08-12
+seed=20261222 ONLINE main teardown_time_s 1000 sig=0.01 reported=2026-10-11 at=2026-08-09
+seed=20261222 FULL main teardown_time_s 1000 sig=0.01 n=89
+seed=20261222 ONLINE main teardown_time_s 5000 sig=0.05 reported=2026-08-14 at=2026-08-12
+seed=20261222 FULL main teardown_time_s 5000 sig=0.05 n=89 2026-08-13
+seed=20261222 ONLINE main teardown_time_s 5000 sig=0.01 reported=2026-08-15 at=2026-08-13
+seed=20261222 FULL main teardown_time_s 5000 sig=0.01 n=89 2026-08-13
+seed=20261222 FULL main controller_restart_time_s 1000 sig=0.05 n=89
+seed=20261222 FULL main controller_restart_time_s 1000 sig=0.01 n=89
+seed=20261222 ONLINE main controller_restart_time_s 5000 sig=0.05 reported=2026-08-18 at=2026-08-13
+seed=20261222 ONLINE main controller_restart_time_s 5000 sig=0.05 reported=2026-09-17 at=2026-09-13
+seed=20261222 ONLINE main controller_restart_time_s 5000 sig=0.05 reported=2026-10-18 at=2026-10-15
+seed=20261222 FULL main controller_restart_time_s 5000 sig=0.05 n=89 2026-08-14
+seed=20261222 ONLINE main controller_restart_time_s 5000 sig=0.01 reported=2026-08-21 at=2026-08-13
+seed=20261222 FULL main controller_restart_time_s 5000 sig=0.01 n=89 2026-08-14
+seed=20261222 FULL v2.4.x setup_time_s 1000 sig=0.05 n=82
+seed=20261222 FULL v2.4.x setup_time_s 1000 sig=0.01 n=82
+seed=20261222 ONLINE v2.4.x setup_time_s 5000 sig=0.05 reported=2026-09-20 at=2026-09-14
+seed=20261222 FULL v2.4.x setup_time_s 5000 sig=0.05 n=82
+seed=20261222 FULL v2.4.x setup_time_s 5000 sig=0.01 n=82
+seed=20261222 FULL v2.4.x teardown_time_s 1000 sig=0.05 n=82
+seed=20261222 FULL v2.4.x teardown_time_s 1000 sig=0.01 n=82
+seed=20261222 FULL v2.4.x teardown_time_s 5000 sig=0.05 n=82
+seed=20261222 FULL v2.4.x teardown_time_s 5000 sig=0.01 n=82
+seed=20261222 FULL v2.4.x controller_restart_time_s 1000 sig=0.05 n=82
+seed=20261222 FULL v2.4.x controller_restart_time_s 1000 sig=0.01 n=82
+seed=20261222 ONLINE v2.4.x controller_restart_time_s 5000 sig=0.05 reported=2026-08-20 at=2026-08-18
+seed=20261222 FULL v2.4.x controller_restart_time_s 5000 sig=0.05 n=82
+seed=20261222 FULL v2.4.x controller_restart_time_s 5000 sig=0.01 n=82
+seed=20261222 FULL v2.3.x setup_time_s 1000 sig=0.05 n=89
+seed=20261222 FULL v2.3.x setup_time_s 1000 sig=0.01 n=89
+seed=20261222 FULL v2.3.x setup_time_s 5000 sig=0.05 n=89
+seed=20261222 FULL v2.3.x setup_time_s 5000 sig=0.01 n=89
+seed=20261222 ONLINE v2.3.x teardown_time_s 1000 sig=0.05 reported=2026-08-12 at=2026-08-10
+seed=20261222 FULL v2.3.x teardown_time_s 1000 sig=0.05 n=89
+seed=20261222 FULL v2.3.x teardown_time_s 1000 sig=0.01 n=89
+seed=20261222 FULL v2.3.x teardown_time_s 5000 sig=0.05 n=89
+seed=20261222 FULL v2.3.x teardown_time_s 5000 sig=0.01 n=89
+seed=1 FULL main setup_time_s 1000 sig=0.05 n=89
+seed=1 FULL main setup_time_s 1000 sig=0.01 n=89
+seed=1 ONLINE main setup_time_s 5000 sig=0.05 reported=2026-09-10 at=2026-08-12
+seed=1 ONLINE main setup_time_s 5000 sig=0.05 reported=2026-09-11 at=2026-08-29
+seed=1 FULL main setup_time_s 5000 sig=0.05 n=89
+seed=1 FULL main setup_time_s 5000 sig=0.01 n=89
+seed=1 ONLINE main teardown_time_s 1000 sig=0.05 reported=2026-09-11 at=2026-08-09
+seed=1 ONLINE main teardown_time_s 1000 sig=0.05 reported=2026-10-17 at=2026-08-12
+seed=1 FULL main teardown_time_s 1000 sig=0.05 n=89 2026-08-12
+seed=1 ONLINE main teardown_time_s 1000 sig=0.01 reported=2026-10-21 at=2026-08-12
+seed=1 FULL main teardown_time_s 1000 sig=0.01 n=89 2026-08-12
+seed=1 ONLINE main teardown_time_s 5000 sig=0.05 reported=2026-08-14 at=2026-08-12
+seed=1 FULL main teardown_time_s 5000 sig=0.05 n=89 2026-08-13
+seed=1 ONLINE main teardown_time_s 5000 sig=0.01 reported=2026-08-16 at=2026-08-13
+seed=1 FULL main teardown_time_s 5000 sig=0.01 n=89 2026-08-13
+seed=1 FULL main controller_restart_time_s 1000 sig=0.05 n=89
+seed=1 FULL main controller_restart_time_s 1000 sig=0.01 n=89
+seed=1 ONLINE main controller_restart_time_s 5000 sig=0.05 reported=2026-08-17 at=2026-08-13
+seed=1 ONLINE main controller_restart_time_s 5000 sig=0.05 reported=2026-09-16 at=2026-09-13
+seed=1 ONLINE main controller_restart_time_s 5000 sig=0.05 reported=2026-10-18 at=2026-10-15
+seed=1 FULL main controller_restart_time_s 5000 sig=0.05 n=89 2026-08-14
+seed=1 ONLINE main controller_restart_time_s 5000 sig=0.01 reported=2026-08-24 at=2026-08-13
+seed=1 FULL main controller_restart_time_s 5000 sig=0.01 n=89 2026-08-14
+seed=1 FULL v2.4.x setup_time_s 1000 sig=0.05 n=82
+seed=1 FULL v2.4.x setup_time_s 1000 sig=0.01 n=82
+seed=1 ONLINE v2.4.x setup_time_s 5000 sig=0.05 reported=2026-09-20 at=2026-09-14
+seed=1 FULL v2.4.x setup_time_s 5000 sig=0.05 n=82
+seed=1 FULL v2.4.x setup_time_s 5000 sig=0.01 n=82
+seed=1 FULL v2.4.x teardown_time_s 1000 sig=0.05 n=82
+seed=1 FULL v2.4.x teardown_time_s 1000 sig=0.01 n=82
+seed=1 FULL v2.4.x teardown_time_s 5000 sig=0.05 n=82
+seed=1 FULL v2.4.x teardown_time_s 5000 sig=0.01 n=82
+seed=1 FULL v2.4.x controller_restart_time_s 1000 sig=0.05 n=82
+seed=1 FULL v2.4.x controller_restart_time_s 1000 sig=0.01 n=82
+seed=1 ONLINE v2.4.x controller_restart_time_s 5000 sig=0.05 reported=2026-08-20 at=2026-08-18
+seed=1 FULL v2.4.x controller_restart_time_s 5000 sig=0.05 n=82
+seed=1 FULL v2.4.x controller_restart_time_s 5000 sig=0.01 n=82
+seed=1 FULL v2.3.x setup_time_s 1000 sig=0.05 n=89
+seed=1 FULL v2.3.x setup_time_s 1000 sig=0.01 n=89
+seed=1 FULL v2.3.x setup_time_s 5000 sig=0.05 n=89
+seed=1 FULL v2.3.x setup_time_s 5000 sig=0.01 n=89
+seed=1 ONLINE v2.3.x teardown_time_s 1000 sig=0.05 reported=2026-08-12 at=2026-08-10
+seed=1 ONLINE v2.3.x teardown_time_s 1000 sig=0.05 reported=2026-10-05 at=2026-10-03
+seed=1 FULL v2.3.x teardown_time_s 1000 sig=0.05 n=89
+seed=1 FULL v2.3.x teardown_time_s 1000 sig=0.01 n=89
+seed=1 FULL v2.3.x teardown_time_s 5000 sig=0.05 n=89
+seed=1 FULL v2.3.x teardown_time_s 5000 sig=0.01 n=89
+seed=2 FULL main setup_time_s 1000 sig=0.05 n=89
+seed=2 FULL main setup_time_s 1000 sig=0.01 n=89
+seed=2 ONLINE main setup_time_s 5000 sig=0.05 reported=2026-09-11 at=2026-08-29
+seed=2 ONLINE main setup_time_s 5000 sig=0.05 reported=2026-09-16 at=2026-08-12
+seed=2 FULL main setup_time_s 5000 sig=0.05 n=89
+seed=2 FULL main setup_time_s 5000 sig=0.01 n=89
+seed=2 ONLINE main teardown_time_s 1000 sig=0.05 reported=2026-09-10 at=2026-08-09
+seed=2 ONLINE main teardown_time_s 1000 sig=0.05 reported=2026-10-17 at=2026-08-12
+seed=2 FULL main teardown_time_s 1000 sig=0.05 n=89 2026-08-12
+seed=2 FULL main teardown_time_s 1000 sig=0.01 n=89
+seed=2 ONLINE main teardown_time_s 5000 sig=0.05 reported=2026-08-14 at=2026-08-12
+seed=2 FULL main teardown_time_s 5000 sig=0.05 n=89 2026-08-13
+seed=2 ONLINE main teardown_time_s 5000 sig=0.01 reported=2026-08-16 at=2026-08-13
+seed=2 FULL main teardown_time_s 5000 sig=0.01 n=89 2026-08-13
+seed=2 FULL main controller_restart_time_s 1000 sig=0.05 n=89
+seed=2 FULL main controller_restart_time_s 1000 sig=0.01 n=89
+seed=2 ONLINE main controller_restart_time_s 5000 sig=0.05 reported=2026-08-17 at=2026-08-13
+seed=2 ONLINE main controller_restart_time_s 5000 sig=0.05 reported=2026-09-17 at=2026-09-13
+seed=2 ONLINE main controller_restart_time_s 5000 sig=0.05 reported=2026-10-18 at=2026-10-15
+seed=2 FULL main controller_restart_time_s 5000 sig=0.05 n=89 2026-08-14
+seed=2 ONLINE main controller_restart_time_s 5000 sig=0.01 reported=2026-08-23 at=2026-08-13
+seed=2 FULL main controller_restart_time_s 5000 sig=0.01 n=89 2026-08-14
+seed=2 FULL v2.4.x setup_time_s 1000 sig=0.05 n=82
+seed=2 FULL v2.4.x setup_time_s 1000 sig=0.01 n=82
+seed=2 ONLINE v2.4.x setup_time_s 5000 sig=0.05 reported=2026-09-20 at=2026-09-14
+seed=2 FULL v2.4.x setup_time_s 5000 sig=0.05 n=82
+seed=2 FULL v2.4.x setup_time_s 5000 sig=0.01 n=82
+seed=2 FULL v2.4.x teardown_time_s 1000 sig=0.05 n=82
+seed=2 FULL v2.4.x teardown_time_s 1000 sig=0.01 n=82
+seed=2 FULL v2.4.x teardown_time_s 5000 sig=0.05 n=82
+seed=2 FULL v2.4.x teardown_time_s 5000 sig=0.01 n=82
+seed=2 FULL v2.4.x controller_restart_time_s 1000 sig=0.05 n=82
+seed=2 FULL v2.4.x controller_restart_time_s 1000 sig=0.01 n=82
+seed=2 FULL v2.4.x controller_restart_time_s 5000 sig=0.05 n=82
+seed=2 FULL v2.4.x controller_restart_time_s 5000 sig=0.01 n=82
+seed=2 FULL v2.3.x setup_time_s 1000 sig=0.05 n=89
+seed=2 FULL v2.3.x setup_time_s 1000 sig=0.01 n=89
+seed=2 FULL v2.3.x setup_time_s 5000 sig=0.05 n=89
+seed=2 FULL v2.3.x setup_time_s 5000 sig=0.01 n=89
+seed=2 ONLINE v2.3.x teardown_time_s 1000 sig=0.05 reported=2026-08-12 at=2026-08-10
+seed=2 ONLINE v2.3.x teardown_time_s 1000 sig=0.05 reported=2026-10-05 at=2026-10-03
+seed=2 FULL v2.3.x teardown_time_s 1000 sig=0.05 n=89
+seed=2 FULL v2.3.x teardown_time_s 1000 sig=0.01 n=89
+seed=2 FULL v2.3.x teardown_time_s 5000 sig=0.05 n=89
+seed=2 FULL v2.3.x teardown_time_s 5000 sig=0.01 n=89
+seed=3 FULL main setup_time_s 1000 sig=0.05 n=89
+seed=3 FULL main setup_time_s 1000 sig=0.01 n=89
+seed=3 ONLINE main setup_time_s 5000 sig=0.05 reported=2026-09-11 at=2026-08-29
+seed=3 ONLINE main setup_time_s 5000 sig=0.05 reported=2026-09-15 at=2026-08-12
+seed=3 FULL main setup_time_s 5000 sig=0.05 n=89
+seed=3 FULL main setup_time_s 5000 sig=0.01 n=89
+seed=3 ONLINE main teardown_time_s 1000 sig=0.05 reported=2026-09-12 at=2026-08-09
+seed=3 ONLINE main teardown_time_s 1000 sig=0.05 reported=2026-10-17 at=2026-08-12
+seed=3 FULL main teardown_time_s 1000 sig=0.05 n=89 2026-08-12
+seed=3 ONLINE main teardown_time_s 1000 sig=0.01 reported=2026-10-02 at=2026-08-09
+seed=3 FULL main teardown_time_s 1000 sig=0.01 n=89
+seed=3 ONLINE main teardown_time_s 5000 sig=0.05 reported=2026-08-14 at=2026-08-12
+seed=3 FULL main teardown_time_s 5000 sig=0.05 n=89 2026-08-13
+seed=3 ONLINE main teardown_time_s 5000 sig=0.01 reported=2026-08-15 at=2026-08-13
+seed=3 FULL main teardown_time_s 5000 sig=0.01 n=89 2026-08-13
+seed=3 FULL main controller_restart_time_s 1000 sig=0.05 n=89
+seed=3 FULL main controller_restart_time_s 1000 sig=0.01 n=89
+seed=3 ONLINE main controller_restart_time_s 5000 sig=0.05 reported=2026-08-18 at=2026-08-13
+seed=3 ONLINE main controller_restart_time_s 5000 sig=0.05 reported=2026-09-16 at=2026-09-13
+seed=3 ONLINE main controller_restart_time_s 5000 sig=0.05 reported=2026-10-18 at=2026-10-15
+seed=3 FULL main controller_restart_time_s 5000 sig=0.05 n=89 2026-08-14
+seed=3 ONLINE main controller_restart_time_s 5000 sig=0.01 reported=2026-08-21 at=2026-08-13
+seed=3 FULL main controller_restart_time_s 5000 sig=0.01 n=89 2026-08-14
+seed=3 FULL v2.4.x setup_time_s 1000 sig=0.05 n=82
+seed=3 FULL v2.4.x setup_time_s 1000 sig=0.01 n=82
+seed=3 ONLINE v2.4.x setup_time_s 5000 sig=0.05 reported=2026-09-29 at=2026-09-14
+seed=3 FULL v2.4.x setup_time_s 5000 sig=0.05 n=82
+seed=3 FULL v2.4.x setup_time_s 5000 sig=0.01 n=82
+seed=3 FULL v2.4.x teardown_time_s 1000 sig=0.05 n=82
+seed=3 FULL v2.4.x teardown_time_s 1000 sig=0.01 n=82
+seed=3 FULL v2.4.x teardown_time_s 5000 sig=0.05 n=82
+seed=3 FULL v2.4.x teardown_time_s 5000 sig=0.01 n=82
+seed=3 FULL v2.4.x controller_restart_time_s 1000 sig=0.05 n=82
+seed=3 FULL v2.4.x controller_restart_time_s 1000 sig=0.01 n=82
+seed=3 ONLINE v2.4.x controller_restart_time_s 5000 sig=0.05 reported=2026-08-20 at=2026-08-18
+seed=3 FULL v2.4.x controller_restart_time_s 5000 sig=0.05 n=82
+seed=3 FULL v2.4.x controller_restart_time_s 5000 sig=0.01 n=82
+seed=3 FULL v2.3.x setup_time_s 1000 sig=0.05 n=89
+seed=3 FULL v2.3.x setup_time_s 1000 sig=0.01 n=89
+seed=3 FULL v2.3.x setup_time_s 5000 sig=0.05 n=89
+seed=3 FULL v2.3.x setup_time_s 5000 sig=0.01 n=89
+seed=3 ONLINE v2.3.x teardown_time_s 1000 sig=0.05 reported=2026-08-12 at=2026-08-10
+seed=3 FULL v2.3.x teardown_time_s 1000 sig=0.05 n=89
+seed=3 FULL v2.3.x teardown_time_s 1000 sig=0.01 n=89
+seed=3 FULL v2.3.x teardown_time_s 5000 sig=0.05 n=89
+seed=3 FULL v2.3.x teardown_time_s 5000 sig=0.01 n=89
+seed=4 FULL main setup_time_s 1000 sig=0.05 n=89
+seed=4 FULL main setup_time_s 1000 sig=0.01 n=89
+seed=4 ONLINE main setup_time_s 5000 sig=0.05 reported=2026-09-11 at=2026-08-29
+seed=4 ONLINE main setup_time_s 5000 sig=0.05 reported=2026-09-15 at=2026-08-12
+seed=4 FULL main setup_time_s 5000 sig=0.05 n=89
+seed=4 FULL main setup_time_s 5000 sig=0.01 n=89
+seed=4 ONLINE main teardown_time_s 1000 sig=0.05 reported=2026-09-09 at=2026-08-09
+seed=4 ONLINE main teardown_time_s 1000 sig=0.05 reported=2026-10-17 at=2026-08-12
+seed=4 FULL main teardown_time_s 1000 sig=0.05 n=89 2026-08-12
+seed=4 ONLINE main teardown_time_s 1000 sig=0.01 reported=2026-09-27 at=2026-08-09
+seed=4 FULL main teardown_time_s 1000 sig=0.01 n=89
+seed=4 ONLINE main teardown_time_s 5000 sig=0.05 reported=2026-08-14 at=2026-08-12
+seed=4 FULL main teardown_time_s 5000 sig=0.05 n=89 2026-08-13
+seed=4 ONLINE main teardown_time_s 5000 sig=0.01 reported=2026-08-16 at=2026-08-13
+seed=4 FULL main teardown_time_s 5000 sig=0.01 n=89 2026-08-13
+seed=4 FULL main controller_restart_time_s 1000 sig=0.05 n=89
+seed=4 FULL main controller_restart_time_s 1000 sig=0.01 n=89
+seed=4 ONLINE main controller_restart_time_s 5000 sig=0.05 reported=2026-08-18 at=2026-08-13
+seed=4 ONLINE main controller_restart_time_s 5000 sig=0.05 reported=2026-09-17 at=2026-09-13
+seed=4 ONLINE main controller_restart_time_s 5000 sig=0.05 reported=2026-10-18 at=2026-10-15
+seed=4 FULL main controller_restart_time_s 5000 sig=0.05 n=89 2026-08-14
+seed=4 ONLINE main controller_restart_time_s 5000 sig=0.01 reported=2026-08-23 at=2026-08-13
+seed=4 FULL main controller_restart_time_s 5000 sig=0.01 n=89 2026-08-14
+seed=4 FULL v2.4.x setup_time_s 1000 sig=0.05 n=82
+seed=4 FULL v2.4.x setup_time_s 1000 sig=0.01 n=82
+seed=4 ONLINE v2.4.x setup_time_s 5000 sig=0.05 reported=2026-09-20 at=2026-09-14
+seed=4 FULL v2.4.x setup_time_s 5000 sig=0.05 n=82
+seed=4 FULL v2.4.x setup_time_s 5000 sig=0.01 n=82
+seed=4 FULL v2.4.x teardown_time_s 1000 sig=0.05 n=82
+seed=4 FULL v2.4.x teardown_time_s 1000 sig=0.01 n=82
+seed=4 FULL v2.4.x teardown_time_s 5000 sig=0.05 n=82
+seed=4 FULL v2.4.x teardown_time_s 5000 sig=0.01 n=82
+seed=4 FULL v2.4.x controller_restart_time_s 1000 sig=0.05 n=82
+seed=4 FULL v2.4.x controller_restart_time_s 1000 sig=0.01 n=82
+seed=4 FULL v2.4.x controller_restart_time_s 5000 sig=0.05 n=82
+seed=4 FULL v2.4.x controller_restart_time_s 5000 sig=0.01 n=82
+seed=4 FULL v2.3.x setup_time_s 1000 sig=0.05 n=89
+seed=4 FULL v2.3.x setup_time_s 1000 sig=0.01 n=89
+seed=4 FULL v2.3.x setup_time_s 5000 sig=0.05 n=89
+seed=4 FULL v2.3.x setup_time_s 5000 sig=0.01 n=89
+seed=4 ONLINE v2.3.x teardown_time_s 1000 sig=0.05 reported=2026-08-12 at=2026-08-10
+seed=4 ONLINE v2.3.x teardown_time_s 1000 sig=0.05 reported=2026-10-05 at=2026-10-03
+seed=4 FULL v2.3.x teardown_time_s 1000 sig=0.05 n=89
+seed=4 FULL v2.3.x teardown_time_s 1000 sig=0.01 n=89
+seed=4 FULL v2.3.x teardown_time_s 5000 sig=0.05 n=89
+seed=4 FULL v2.3.x teardown_time_s 5000 sig=0.01 n=89
+seed=5 FULL main setup_time_s 1000 sig=0.05 n=89
+seed=5 FULL main setup_time_s 1000 sig=0.01 n=89
+seed=5 ONLINE main setup_time_s 5000 sig=0.05 reported=2026-09-10 at=2026-08-12
+seed=5 ONLINE main setup_time_s 5000 sig=0.05 reported=2026-09-11 at=2026-08-29
+seed=5 FULL main setup_time_s 5000 sig=0.05 n=89
+seed=5 FULL main setup_time_s 5000 sig=0.01 n=89
+seed=5 ONLINE main teardown_time_s 1000 sig=0.05 reported=2026-09-09 at=2026-08-09
+seed=5 ONLINE main teardown_time_s 1000 sig=0.05 reported=2026-10-17 at=2026-08-12
+seed=5 FULL main teardown_time_s 1000 sig=0.05 n=89 2026-08-12
+seed=5 ONLINE main teardown_time_s 1000 sig=0.01 reported=2026-10-13 at=2026-08-09
+seed=5 ONLINE main teardown_time_s 1000 sig=0.01 reported=2026-10-18 at=2026-08-12
+seed=5 FULL main teardown_time_s 1000 sig=0.01 n=89 2026-08-12
+seed=5 ONLINE main teardown_time_s 5000 sig=0.05 reported=2026-08-14 at=2026-08-12
+seed=5 FULL main teardown_time_s 5000 sig=0.05 n=89 2026-08-13
+seed=5 ONLINE main teardown_time_s 5000 sig=0.01 reported=2026-08-15 at=2026-08-13
+seed=5 FULL main teardown_time_s 5000 sig=0.01 n=89 2026-08-13
+seed=5 FULL main controller_restart_time_s 1000 sig=0.05 n=89
+seed=5 FULL main controller_restart_time_s 1000 sig=0.01 n=89
+seed=5 ONLINE main controller_restart_time_s 5000 sig=0.05 reported=2026-08-19 at=2026-08-13
+seed=5 ONLINE main controller_restart_time_s 5000 sig=0.05 reported=2026-09-16 at=2026-09-13
+seed=5 ONLINE main controller_restart_time_s 5000 sig=0.05 reported=2026-10-18 at=2026-10-15
+seed=5 FULL main controller_restart_time_s 5000 sig=0.05 n=89 2026-08-14 2026-10-15
+seed=5 ONLINE main controller_restart_time_s 5000 sig=0.01 reported=2026-08-20 at=2026-08-13
+seed=5 FULL main controller_restart_time_s 5000 sig=0.01 n=89 2026-08-14
+seed=5 FULL v2.4.x setup_time_s 1000 sig=0.05 n=82
+seed=5 FULL v2.4.x setup_time_s 1000 sig=0.01 n=82
+seed=5 ONLINE v2.4.x setup_time_s 5000 sig=0.05 reported=2026-09-20 at=2026-09-14
+seed=5 FULL v2.4.x setup_time_s 5000 sig=0.05 n=82
+seed=5 FULL v2.4.x setup_time_s 5000 sig=0.01 n=82
+seed=5 FULL v2.4.x teardown_time_s 1000 sig=0.05 n=82
+seed=5 FULL v2.4.x teardown_time_s 1000 sig=0.01 n=82
+seed=5 FULL v2.4.x teardown_time_s 5000 sig=0.05 n=82
+seed=5 FULL v2.4.x teardown_time_s 5000 sig=0.01 n=82
+seed=5 ONLINE v2.4.x controller_restart_time_s 1000 sig=0.05 reported=2026-08-31 at=2026-08-26
+seed=5 FULL v2.4.x controller_restart_time_s 1000 sig=0.05 n=82
+seed=5 FULL v2.4.x controller_restart_time_s 1000 sig=0.01 n=82
+seed=5 ONLINE v2.4.x controller_restart_time_s 5000 sig=0.05 reported=2026-08-20 at=2026-08-18
+seed=5 FULL v2.4.x controller_restart_time_s 5000 sig=0.05 n=82
+seed=5 FULL v2.4.x controller_restart_time_s 5000 sig=0.01 n=82
+seed=5 FULL v2.3.x setup_time_s 1000 sig=0.05 n=89
+seed=5 FULL v2.3.x setup_time_s 1000 sig=0.01 n=89
+seed=5 FULL v2.3.x setup_time_s 5000 sig=0.05 n=89
+seed=5 FULL v2.3.x setup_time_s 5000 sig=0.01 n=89
+seed=5 ONLINE v2.3.x teardown_time_s 1000 sig=0.05 reported=2026-08-12 at=2026-08-10
+seed=5 ONLINE v2.3.x teardown_time_s 1000 sig=0.05 reported=2026-10-05 at=2026-10-03
+seed=5 FULL v2.3.x teardown_time_s 1000 sig=0.05 n=89
+seed=5 FULL v2.3.x teardown_time_s 1000 sig=0.01 n=89
+seed=5 FULL v2.3.x teardown_time_s 5000 sig=0.05 n=89
+seed=5 FULL v2.3.x teardown_time_s 5000 sig=0.01 n=89
+seed=6 FULL main setup_time_s 1000 sig=0.05 n=89
+seed=6 FULL main setup_time_s 1000 sig=0.01 n=89
+seed=6 ONLINE main setup_time_s 5000 sig=0.05 reported=2026-09-10 at=2026-08-12
+seed=6 ONLINE main setup_time_s 5000 sig=0.05 reported=2026-09-11 at=2026-08-29
+seed=6 FULL main setup_time_s 5000 sig=0.05 n=89
+seed=6 FULL main setup_time_s 5000 sig=0.01 n=89
+seed=6 ONLINE main teardown_time_s 1000 sig=0.05 reported=2026-09-09 at=2026-08-09
+seed=6 ONLINE main teardown_time_s 1000 sig=0.05 reported=2026-10-17 at=2026-08-12
+seed=6 FULL main teardown_time_s 1000 sig=0.05 n=89 2026-08-12
+seed=6 ONLINE main teardown_time_s 1000 sig=0.01 reported=2026-10-18 at=2026-08-12
+seed=6 FULL main teardown_time_s 1000 sig=0.01 n=89 2026-08-12
+seed=6 ONLINE main teardown_time_s 5000 sig=0.05 reported=2026-08-14 at=2026-08-12
+seed=6 FULL main teardown_time_s 5000 sig=0.05 n=89 2026-08-13
+seed=6 ONLINE main teardown_time_s 5000 sig=0.01 reported=2026-08-15 at=2026-08-13
+seed=6 FULL main teardown_time_s 5000 sig=0.01 n=89 2026-08-13
+seed=6 FULL main controller_restart_time_s 1000 sig=0.05 n=89
+seed=6 FULL main controller_restart_time_s 1000 sig=0.01 n=89
+seed=6 ONLINE main controller_restart_time_s 5000 sig=0.05 reported=2026-08-17 at=2026-08-13
+seed=6 ONLINE main controller_restart_time_s 5000 sig=0.05 reported=2026-09-17 at=2026-09-13
+seed=6 ONLINE main controller_restart_time_s 5000 sig=0.05 reported=2026-10-18 at=2026-10-15
+seed=6 FULL main controller_restart_time_s 5000 sig=0.05 n=89 2026-08-14 2026-10-15
+seed=6 ONLINE main controller_restart_time_s 5000 sig=0.01 reported=2026-08-22 at=2026-08-13
+seed=6 FULL main controller_restart_time_s 5000 sig=0.01 n=89 2026-08-14
+seed=6 FULL v2.4.x setup_time_s 1000 sig=0.05 n=82
+seed=6 FULL v2.4.x setup_time_s 1000 sig=0.01 n=82
+seed=6 ONLINE v2.4.x setup_time_s 5000 sig=0.05 reported=2026-09-20 at=2026-09-14
+seed=6 FULL v2.4.x setup_time_s 5000 sig=0.05 n=82
+seed=6 FULL v2.4.x setup_time_s 5000 sig=0.01 n=82
+seed=6 FULL v2.4.x teardown_time_s 1000 sig=0.05 n=82
+seed=6 FULL v2.4.x teardown_time_s 1000 sig=0.01 n=82
+seed=6 FULL v2.4.x teardown_time_s 5000 sig=0.05 n=82
+seed=6 FULL v2.4.x teardown_time_s 5000 sig=0.01 n=82
+seed=6 ONLINE v2.4.x controller_restart_time_s 1000 sig=0.05 reported=2026-08-31 at=2026-08-26
+seed=6 FULL v2.4.x controller_restart_time_s 1000 sig=0.05 n=82
+seed=6 FULL v2.4.x controller_restart_time_s 1000 sig=0.01 n=82
+seed=6 ONLINE v2.4.x controller_restart_time_s 5000 sig=0.05 reported=2026-08-17 at=2026-08-10
+seed=6 FULL v2.4.x controller_restart_time_s 5000 sig=0.05 n=82
+seed=6 FULL v2.4.x controller_restart_time_s 5000 sig=0.01 n=82
+seed=6 FULL v2.3.x setup_time_s 1000 sig=0.05 n=89
+seed=6 FULL v2.3.x setup_time_s 1000 sig=0.01 n=89
+seed=6 FULL v2.3.x setup_time_s 5000 sig=0.05 n=89
+seed=6 FULL v2.3.x setup_time_s 5000 sig=0.01 n=89
+seed=6 ONLINE v2.3.x teardown_time_s 1000 sig=0.05 reported=2026-08-12 at=2026-08-10
+seed=6 FULL v2.3.x teardown_time_s 1000 sig=0.05 n=89
+seed=6 FULL v2.3.x teardown_time_s 1000 sig=0.01 n=89
+seed=6 FULL v2.3.x teardown_time_s 5000 sig=0.05 n=89
+seed=6 FULL v2.3.x teardown_time_s 5000 sig=0.01 n=89
+seed=7 FULL main setup_time_s 1000 sig=0.05 n=89
+seed=7 FULL main setup_time_s 1000 sig=0.01 n=89
+seed=7 ONLINE main setup_time_s 5000 sig=0.05 reported=2026-09-11 at=2026-08-29
+seed=7 ONLINE main setup_time_s 5000 sig=0.05 reported=2026-09-15 at=2026-08-12
+seed=7 FULL main setup_time_s 5000 sig=0.05 n=89
+seed=7 FULL main setup_time_s 5000 sig=0.01 n=89
+seed=7 ONLINE main teardown_time_s 1000 sig=0.05 reported=2026-09-14 at=2026-08-09
+seed=7 ONLINE main teardown_time_s 1000 sig=0.05 reported=2026-10-17 at=2026-08-12
+seed=7 FULL main teardown_time_s 1000 sig=0.05 n=89 2026-08-12
+seed=7 ONLINE main teardown_time_s 1000 sig=0.01 reported=2026-10-14 at=2026-08-09
+seed=7 ONLINE main teardown_time_s 1000 sig=0.01 reported=2026-10-19 at=2026-08-12
+seed=7 FULL main teardown_time_s 1000 sig=0.01 n=89
+seed=7 ONLINE main teardown_time_s 5000 sig=0.05 reported=2026-08-14 at=2026-08-12
+seed=7 FULL main teardown_time_s 5000 sig=0.05 n=89 2026-08-13
+seed=7 ONLINE main teardown_time_s 5000 sig=0.01 reported=2026-08-15 at=2026-08-13
+seed=7 FULL main teardown_time_s 5000 sig=0.01 n=89 2026-08-13
+seed=7 FULL main controller_restart_time_s 1000 sig=0.05 n=89
+seed=7 FULL main controller_restart_time_s 1000 sig=0.01 n=89
+seed=7 ONLINE main controller_restart_time_s 5000 sig=0.05 reported=2026-08-17 at=2026-08-13
+seed=7 ONLINE main controller_restart_time_s 5000 sig=0.05 reported=2026-09-16 at=2026-09-13
+seed=7 ONLINE main controller_restart_time_s 5000 sig=0.05 reported=2026-10-18 at=2026-10-15
+seed=7 FULL main controller_restart_time_s 5000 sig=0.05 n=89 2026-08-14
+seed=7 ONLINE main controller_restart_time_s 5000 sig=0.01 reported=2026-08-21 at=2026-08-13
+seed=7 FULL main controller_restart_time_s 5000 sig=0.01 n=89 2026-08-14
+seed=7 FULL v2.4.x setup_time_s 1000 sig=0.05 n=82
+seed=7 FULL v2.4.x setup_time_s 1000 sig=0.01 n=82
+seed=7 ONLINE v2.4.x setup_time_s 5000 sig=0.05 reported=2026-09-20 at=2026-09-14
+seed=7 FULL v2.4.x setup_time_s 5000 sig=0.05 n=82
+seed=7 ONLINE v2.4.x setup_time_s 5000 sig=0.01 reported=2026-09-20 at=2026-09-14
+seed=7 FULL v2.4.x setup_time_s 5000 sig=0.01 n=82
+seed=7 FULL v2.4.x teardown_time_s 1000 sig=0.05 n=82
+seed=7 FULL v2.4.x teardown_time_s 1000 sig=0.01 n=82
+seed=7 FULL v2.4.x teardown_time_s 5000 sig=0.05 n=82
+seed=7 FULL v2.4.x teardown_time_s 5000 sig=0.01 n=82
+seed=7 FULL v2.4.x controller_restart_time_s 1000 sig=0.05 n=82
+seed=7 FULL v2.4.x controller_restart_time_s 1000 sig=0.01 n=82
+seed=7 ONLINE v2.4.x controller_restart_time_s 5000 sig=0.05 reported=2026-08-20 at=2026-08-18
+seed=7 FULL v2.4.x controller_restart_time_s 5000 sig=0.05 n=82
+seed=7 FULL v2.4.x controller_restart_time_s 5000 sig=0.01 n=82
+seed=7 FULL v2.3.x setup_time_s 1000 sig=0.05 n=89
+seed=7 FULL v2.3.x setup_time_s 1000 sig=0.01 n=89
+seed=7 FULL v2.3.x setup_time_s 5000 sig=0.05 n=89
+seed=7 FULL v2.3.x setup_time_s 5000 sig=0.01 n=89
+seed=7 ONLINE v2.3.x teardown_time_s 1000 sig=0.05 reported=2026-08-12 at=2026-08-10
+seed=7 FULL v2.3.x teardown_time_s 1000 sig=0.05 n=89
+seed=7 ONLINE v2.3.x teardown_time_s 1000 sig=0.01 reported=2026-08-12 at=2026-08-10
+seed=7 FULL v2.3.x teardown_time_s 1000 sig=0.01 n=89
+seed=7 FULL v2.3.x teardown_time_s 5000 sig=0.05 n=89
+seed=7 FULL v2.3.x teardown_time_s 5000 sig=0.01 n=89
+seed=8 FULL main setup_time_s 1000 sig=0.05 n=89
+seed=8 FULL main setup_time_s 1000 sig=0.01 n=89
+seed=8 ONLINE main setup_time_s 5000 sig=0.05 reported=2026-09-10 at=2026-08-12
+seed=8 ONLINE main setup_time_s 5000 sig=0.05 reported=2026-09-11 at=2026-08-29
+seed=8 FULL main setup_time_s 5000 sig=0.05 n=89
+seed=8 FULL main setup_time_s 5000 sig=0.01 n=89
+seed=8 ONLINE main teardown_time_s 1000 sig=0.05 reported=2026-09-10 at=2026-08-09
+seed=8 ONLINE main teardown_time_s 1000 sig=0.05 reported=2026-10-17 at=2026-08-12
+seed=8 FULL main teardown_time_s 1000 sig=0.05 n=89 2026-08-12
+seed=8 ONLINE main teardown_time_s 1000 sig=0.01 reported=2026-10-12 at=2026-08-09
+seed=8 FULL main teardown_time_s 1000 sig=0.01 n=89
+seed=8 ONLINE main teardown_time_s 5000 sig=0.05 reported=2026-08-14 at=2026-08-12
+seed=8 FULL main teardown_time_s 5000 sig=0.05 n=89 2026-08-13
+seed=8 ONLINE main teardown_time_s 5000 sig=0.01 reported=2026-08-15 at=2026-08-13
+seed=8 FULL main teardown_time_s 5000 sig=0.01 n=89 2026-08-13
+seed=8 FULL main controller_restart_time_s 1000 sig=0.05 n=89
+seed=8 FULL main controller_restart_time_s 1000 sig=0.01 n=89
+seed=8 ONLINE main controller_restart_time_s 5000 sig=0.05 reported=2026-08-19 at=2026-08-13
+seed=8 ONLINE main controller_restart_time_s 5000 sig=0.05 reported=2026-09-17 at=2026-09-13
+seed=8 ONLINE main controller_restart_time_s 5000 sig=0.05 reported=2026-10-18 at=2026-10-15
+seed=8 FULL main controller_restart_time_s 5000 sig=0.05 n=89 2026-08-14
+seed=8 ONLINE main controller_restart_time_s 5000 sig=0.01 reported=2026-08-20 at=2026-08-13
+seed=8 FULL main controller_restart_time_s 5000 sig=0.01 n=89 2026-08-14
+seed=8 FULL v2.4.x setup_time_s 1000 sig=0.05 n=82
+seed=8 FULL v2.4.x setup_time_s 1000 sig=0.01 n=82
+seed=8 ONLINE v2.4.x setup_time_s 5000 sig=0.05 reported=2026-09-28 at=2026-09-14
+seed=8 FULL v2.4.x setup_time_s 5000 sig=0.05 n=82
+seed=8 FULL v2.4.x setup_time_s 5000 sig=0.01 n=82
+seed=8 FULL v2.4.x teardown_time_s 1000 sig=0.05 n=82
+seed=8 FULL v2.4.x teardown_time_s 1000 sig=0.01 n=82
+seed=8 FULL v2.4.x teardown_time_s 5000 sig=0.05 n=82
+seed=8 FULL v2.4.x teardown_time_s 5000 sig=0.01 n=82
+seed=8 FULL v2.4.x controller_restart_time_s 1000 sig=0.05 n=82
+seed=8 FULL v2.4.x controller_restart_time_s 1000 sig=0.01 n=82
+seed=8 ONLINE v2.4.x controller_restart_time_s 5000 sig=0.05 reported=2026-08-20 at=2026-08-18
+seed=8 FULL v2.4.x controller_restart_time_s 5000 sig=0.05 n=82
+seed=8 FULL v2.4.x controller_restart_time_s 5000 sig=0.01 n=82
+seed=8 FULL v2.3.x setup_time_s 1000 sig=0.05 n=89
+seed=8 FULL v2.3.x setup_time_s 1000 sig=0.01 n=89
+seed=8 FULL v2.3.x setup_time_s 5000 sig=0.05 n=89
+seed=8 FULL v2.3.x setup_time_s 5000 sig=0.01 n=89
+seed=8 ONLINE v2.3.x teardown_time_s 1000 sig=0.05 reported=2026-08-12 at=2026-08-10
+seed=8 FULL v2.3.x teardown_time_s 1000 sig=0.05 n=89
+seed=8 FULL v2.3.x teardown_time_s 1000 sig=0.01 n=89
+seed=8 FULL v2.3.x teardown_time_s 5000 sig=0.05 n=89
+seed=8 FULL v2.3.x teardown_time_s 5000 sig=0.01 n=89
+seed=9 FULL main setup_time_s 1000 sig=0.05 n=89
+seed=9 FULL main setup_time_s 1000 sig=0.01 n=89
+seed=9 ONLINE main setup_time_s 5000 sig=0.05 reported=2026-09-10 at=2026-08-12
+seed=9 ONLINE main setup_time_s 5000 sig=0.05 reported=2026-09-12 at=2026-08-29
+seed=9 FULL main setup_time_s 5000 sig=0.05 n=89
+seed=9 FULL main setup_time_s 5000 sig=0.01 n=89
+seed=9 ONLINE main teardown_time_s 1000 sig=0.05 reported=2026-09-07 at=2026-08-09
+seed=9 ONLINE main teardown_time_s 1000 sig=0.05 reported=2026-10-17 at=2026-08-12
+seed=9 FULL main teardown_time_s 1000 sig=0.05 n=89 2026-08-12
+seed=9 ONLINE main teardown_time_s 1000 sig=0.01 reported=2026-10-13 at=2026-08-09
+seed=9 ONLINE main teardown_time_s 1000 sig=0.01 reported=2026-10-20 at=2026-08-12
+seed=9 FULL main teardown_time_s 1000 sig=0.01 n=89
+seed=9 ONLINE main teardown_time_s 5000 sig=0.05 reported=2026-08-14 at=2026-08-12
+seed=9 FULL main teardown_time_s 5000 sig=0.05 n=89 2026-08-13
+seed=9 ONLINE main teardown_time_s 5000 sig=0.01 reported=2026-08-15 at=2026-08-13
+seed=9 FULL main teardown_time_s 5000 sig=0.01 n=89 2026-08-13
+seed=9 FULL main controller_restart_time_s 1000 sig=0.05 n=89
+seed=9 FULL main controller_restart_time_s 1000 sig=0.01 n=89
+seed=9 ONLINE main controller_restart_time_s 5000 sig=0.05 reported=2026-08-19 at=2026-08-13
+seed=9 ONLINE main controller_restart_time_s 5000 sig=0.05 reported=2026-09-17 at=2026-09-13
+seed=9 ONLINE main controller_restart_time_s 5000 sig=0.05 reported=2026-10-18 at=2026-10-15
+seed=9 FULL main controller_restart_time_s 5000 sig=0.05 n=89 2026-08-14 2026-10-15
+seed=9 ONLINE main controller_restart_time_s 5000 sig=0.01 reported=2026-08-22 at=2026-08-13
+seed=9 FULL main controller_restart_time_s 5000 sig=0.01 n=89 2026-08-14
+seed=9 FULL v2.4.x setup_time_s 1000 sig=0.05 n=82
+seed=9 FULL v2.4.x setup_time_s 1000 sig=0.01 n=82
+seed=9 ONLINE v2.4.x setup_time_s 5000 sig=0.05 reported=2026-09-20 at=2026-09-14
+seed=9 FULL v2.4.x setup_time_s 5000 sig=0.05 n=82
+seed=9 FULL v2.4.x setup_time_s 5000 sig=0.01 n=82
+seed=9 FULL v2.4.x teardown_time_s 1000 sig=0.05 n=82
+seed=9 FULL v2.4.x teardown_time_s 1000 sig=0.01 n=82
+seed=9 FULL v2.4.x teardown_time_s 5000 sig=0.05 n=82
+seed=9 FULL v2.4.x teardown_time_s 5000 sig=0.01 n=82
+seed=9 FULL v2.4.x controller_restart_time_s 1000 sig=0.05 n=82
+seed=9 FULL v2.4.x controller_restart_time_s 1000 sig=0.01 n=82
+seed=9 ONLINE v2.4.x controller_restart_time_s 5000 sig=0.05 reported=2026-08-20 at=2026-08-18
+seed=9 FULL v2.4.x controller_restart_time_s 5000 sig=0.05 n=82
+seed=9 FULL v2.4.x controller_restart_time_s 5000 sig=0.01 n=82
+seed=9 FULL v2.3.x setup_time_s 1000 sig=0.05 n=89
+seed=9 FULL v2.3.x setup_time_s 1000 sig=0.01 n=89
+seed=9 FULL v2.3.x setup_time_s 5000 sig=0.05 n=89
+seed=9 FULL v2.3.x setup_time_s 5000 sig=0.01 n=89
+seed=9 ONLINE v2.3.x teardown_time_s 1000 sig=0.05 reported=2026-08-12 at=2026-08-10
+seed=9 ONLINE v2.3.x teardown_time_s 1000 sig=0.05 reported=2026-10-05 at=2026-10-03
+seed=9 FULL v2.3.x teardown_time_s 1000 sig=0.05 n=89
+seed=9 FULL v2.3.x teardown_time_s 1000 sig=0.01 n=89
+seed=9 FULL v2.3.x teardown_time_s 5000 sig=0.05 n=89
+seed=9 FULL v2.3.x teardown_time_s 5000 sig=0.01 n=89
+seed=10 FULL main setup_time_s 1000 sig=0.05 n=89
+seed=10 FULL main setup_time_s 1000 sig=0.01 n=89
+seed=10 ONLINE main setup_time_s 5000 sig=0.05 reported=2026-09-08 at=2026-08-12
+seed=10 ONLINE main setup_time_s 5000 sig=0.05 reported=2026-09-11 at=2026-08-29
+seed=10 FULL main setup_time_s 5000 sig=0.05 n=89
+seed=10 FULL main setup_time_s 5000 sig=0.01 n=89
+seed=10 ONLINE main teardown_time_s 1000 sig=0.05 reported=2026-09-11 at=2026-08-09
+seed=10 ONLINE main teardown_time_s 1000 sig=0.05 reported=2026-10-17 at=2026-08-12
+seed=10 FULL main teardown_time_s 1000 sig=0.05 n=89 2026-08-12
+seed=10 FULL main teardown_time_s 1000 sig=0.01 n=89
+seed=10 ONLINE main teardown_time_s 5000 sig=0.05 reported=2026-08-14 at=2026-08-12
+seed=10 FULL main teardown_time_s 5000 sig=0.05 n=89 2026-08-13
+seed=10 ONLINE main teardown_time_s 5000 sig=0.01 reported=2026-08-16 at=2026-08-13
+seed=10 FULL main teardown_time_s 5000 sig=0.01 n=89 2026-08-13
+seed=10 FULL main controller_restart_time_s 1000 sig=0.05 n=89
+seed=10 FULL main controller_restart_time_s 1000 sig=0.01 n=89
+seed=10 ONLINE main controller_restart_time_s 5000 sig=0.05 reported=2026-08-19 at=2026-08-13
+seed=10 ONLINE main controller_restart_time_s 5000 sig=0.05 reported=2026-09-17 at=2026-09-13
+seed=10 ONLINE main controller_restart_time_s 5000 sig=0.05 reported=2026-10-18 at=2026-10-15
+seed=10 FULL main controller_restart_time_s 5000 sig=0.05 n=89 2026-08-14
+seed=10 ONLINE main controller_restart_time_s 5000 sig=0.01 reported=2026-08-21 at=2026-08-13
+seed=10 FULL main controller_restart_time_s 5000 sig=0.01 n=89 2026-08-14
+seed=10 FULL v2.4.x setup_time_s 1000 sig=0.05 n=82
+seed=10 FULL v2.4.x setup_time_s 1000 sig=0.01 n=82
+seed=10 ONLINE v2.4.x setup_time_s 5000 sig=0.05 reported=2026-09-20 at=2026-09-14
+seed=10 FULL v2.4.x setup_time_s 5000 sig=0.05 n=82
+seed=10 FULL v2.4.x setup_time_s 5000 sig=0.01 n=82
+seed=10 FULL v2.4.x teardown_time_s 1000 sig=0.05 n=82
+seed=10 FULL v2.4.x teardown_time_s 1000 sig=0.01 n=82
+seed=10 FULL v2.4.x teardown_time_s 5000 sig=0.05 n=82
+seed=10 FULL v2.4.x teardown_time_s 5000 sig=0.01 n=82
+seed=10 ONLINE v2.4.x controller_restart_time_s 1000 sig=0.05 reported=2026-08-31 at=2026-08-26
+seed=10 FULL v2.4.x controller_restart_time_s 1000 sig=0.05 n=82
+seed=10 FULL v2.4.x controller_restart_time_s 1000 sig=0.01 n=82
+seed=10 ONLINE v2.4.x controller_restart_time_s 5000 sig=0.05 reported=2026-08-20 at=2026-08-18
+seed=10 FULL v2.4.x controller_restart_time_s 5000 sig=0.05 n=82
+seed=10 FULL v2.4.x controller_restart_time_s 5000 sig=0.01 n=82
+seed=10 FULL v2.3.x setup_time_s 1000 sig=0.05 n=89
+seed=10 FULL v2.3.x setup_time_s 1000 sig=0.01 n=89
+seed=10 FULL v2.3.x setup_time_s 5000 sig=0.05 n=89
+seed=10 FULL v2.3.x setup_time_s 5000 sig=0.01 n=89
+seed=10 ONLINE v2.3.x teardown_time_s 1000 sig=0.05 reported=2026-08-12 at=2026-08-10
+seed=10 FULL v2.3.x teardown_time_s 1000 sig=0.05 n=89
+seed=10 FULL v2.3.x teardown_time_s 1000 sig=0.01 n=89
+seed=10 FULL v2.3.x teardown_time_s 5000 sig=0.05 n=89
+seed=10 FULL v2.3.x teardown_time_s 5000 sig=0.01 n=89
