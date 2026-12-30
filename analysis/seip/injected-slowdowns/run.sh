@@ -5,6 +5,7 @@ cd "$(dirname "$0")"
 B=$(mktemp -d); trap 'rm -rf "$B"' EXIT
 CC=${CC:-cc}
 $CC -O2 -Wno-unused-result -o "$B/injected" detect_injected.c -lm
+$CC -O2 -Wno-unused-result -DROUND=0 -o "$B/unrounded" detect_injected.c -lm
 $CC -O2 -Wno-unused-result -DAGG=0 -o "$B/partial_median" detect_partial.c -lm
 $CC -O2 -Wno-unused-result -DAGG=1 -o "$B/partial_max" detect_partial.c -lm
 python3 export_series.py results/series.txt
@@ -19,6 +20,11 @@ study injected results/series_trimmed.txt results/injected.txt
 report results/injected.txt results/injected-summary.txt
 for s in 11 12 13; do study injected results/series_trimmed.txt "$B/s$s" $s; report "$B/s$s" "results/injected-seed$s-summary.txt"; done
 study injected results/series.txt "$B/whole"; report "$B/whole" results/injected-whole-series-summary.txt
+
+# fairness checks: only the 12 series that have static limits, and slowdowns that are not rounded up to the next poll
+grep '^INJ' results/injected.txt | grep -v controller_restart > "$B/common"; report "$B/common" results/injected-common12-summary.txt
+study unrounded results/series_trimmed.txt results/injected-unrounded.txt
+report results/injected-unrounded.txt results/injected-unrounded-summary.txt
 
 # slowdowns that hit one value in three
 for a in median max; do
