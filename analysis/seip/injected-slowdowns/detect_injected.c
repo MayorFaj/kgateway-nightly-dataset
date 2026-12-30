@@ -6,6 +6,10 @@
    Added after the first results, because E-divisive needs three nights and a gate only one: a k = 1.5 gate that
    must trip three nights running. It draws no random numbers, so the other results do not change.
    Usage: detect_injected PART OF TRIALS [SEED] < series.txt */
+/* Compile with -DROUND=0 to add the exact slowdown without rounding it up to the next poll. */
+#ifndef ROUND
+#define ROUND 1
+#endif
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
@@ -48,7 +52,7 @@ int main(int ac,char**av){
       printf("FULL %s %s %s sig=%s n=%d",x->b,x->m,x->r,g?"0.01":"0.05",n);for(int q=0;q<nc0[g][n];q++)printf(" %s",x->d[c0[g][n][q]]);printf("\n");}
     for(int z=0;z<4;z++){int hit[7]={0},ch[7]={0},H[7][11]={{0}};
       for(int t=0;t<TR;t++){int st=14+(int)(U()*(n-10-14+1));double v[MAXN][8],y[MAXN];
-        for(int i=0;i<n;i++){for(int j=0;j<x->k[i];j++){double w=x->v[i][j];if(i>=st){double tr=w-U()*x->step,sl=tr*(1+SL[z]);if(sl>w)w+=ceil((sl-w)/x->step-1e-9)*x->step;}v[i][j]=w;}y[i]=med(v[i],x->k[i]);}
+        for(int i=0;i<n;i++){for(int j=0;j<x->k[i];j++){double w=x->v[i][j];if(i>=st){double tr=w-U()*x->step,sl=tr*(1+SL[z]);if(ROUND){if(sl>w)w+=ceil((sl-w)/x->step-1e-9)*x->step;}else w+=sl-tr;}v[i][j]=w;}y[i]=med(v[i],x->k[i]);}
         for(int o=0;o<2;o++){double*yy=o?y0:y;int f[7]={0};
           for(int i=st;i<st+10&&i<n;i++){
             if(x->lim>0&&!f[0])for(int j=0;j<x->k[i];j++)if((o?x->v[i][j]:v[i][j])>x->lim){f[0]=i-st+1;break;}

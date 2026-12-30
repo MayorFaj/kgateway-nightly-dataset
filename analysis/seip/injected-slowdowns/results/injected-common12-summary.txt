@@ -1,0 +1,45 @@
+all 0.10 | static 2% 2% net 0% d4 | k=1.5 30% 20% net 10% d4 | k=2 12% 12% net -0% d4 | k=3 3% 3% net 0% d4 | E-div .05 30% 1% net 29% d5 | E-div .01 14% 0% net 14% d6 | k=1.5 x3 1% 0% net 1% d7
+all 0.20 | static 4% 2% net 2% d5 | k=1.5 39% 21% net 18% d3 | k=2 13% 12% net 1% d4 | k=3 3% 2% net 0% d4 | E-div .05 56% 2% net 54% d3 | E-div .01 42% 0% net 42% d4 | k=1.5 x3 2% 0% net 2% d5
+all 0.50 | static 3% 2% net 2% d4 | k=1.5 81% 21% net 61% d2 | k=2 18% 12% net 6% d2 | k=3 5% 3% net 2% d3 | E-div .05 84% 1% net 83% d3 | E-div .01 76% 0% net 76% d3 | k=1.5 x3 14% 0% net 14% d3
+all 1.00 | static 21% 3% net 19% d3 | k=1.5 99% 20% net 78% d1 | k=2 64% 12% net 52% d2 | k=3 9% 3% net 6% d2 | E-div .05 93% 2% net 91% d3 | E-div .01 90% 0% net 90% d3 | k=1.5 x3 70% 0% net 70% d3
+setup 0.10 | static 0% 0% net 0% dNone | k=1.5 13% 8% net 5% d5 | k=2 6% 6% net 0% d4 | k=3 6% 6% net 0% d4 | E-div .05 44% 2% net 43% d5 | E-div .01 24% 0% net 24% d7 | k=1.5 x3 0% 0% net 0% d10
+setup 0.20 | static 0% 0% net 0% dNone | k=1.5 15% 8% net 8% d4 | k=2 6% 5% net 0% d4 | k=3 5% 5% net 0% d5 | E-div .05 77% 2% net 74% d3 | E-div .01 69% 0% net 69% d4 | k=1.5 x3 0% 0% net 0% d3
+setup 0.50 | static 0% 0% net 0% dNone | k=1.5 73% 8% net 66% d2 | k=2 8% 6% net 1% d4 | k=3 6% 6% net 0% d5 | E-div .05 83% 1% net 81% d3 | E-div .01 81% 0% net 81% d3 | k=1.5 x3 9% 0% net 9% d3
+setup 1.00 | static 33% 0% net 33% d3 | k=1.5 98% 9% net 89% d1 | k=2 56% 7% net 49% d2 | k=3 7% 6% net 1% d3 | E-div .05 86% 2% net 84% d3 | E-div .01 83% 0% net 83% d3 | k=1.5 x3 72% 0% net 72% d3
+teardown 0.10 | static 5% 5% net 0% d4 | k=1.5 48% 32% net 16% d3 | k=2 18% 19% net -0% d4 | k=3 1% 0% net 1% d4 | E-div .05 16% 1% net 15% d4 | E-div .01 4% 0% net 4% d5 | k=1.5 x3 1% 0% net 1% d7
+teardown 0.20 | static 7% 4% net 4% d5 | k=1.5 63% 34% net 29% d3 | k=2 20% 19% net 1% d3 | k=3 0% 0% net 0% d2 | E-div .05 34% 1% net 33% d4 | E-div .01 16% 0% net 16% d5 | k=1.5 x3 4% 0% net 4% d5
+teardown 0.50 | static 7% 3% net 4% d4 | k=1.5 89% 33% net 56% d2 | k=2 28% 18% net 10% d2 | k=3 4% 0% net 4% d2 | E-div .05 85% 1% net 84% d3 | E-div .01 70% 0% net 70% d4 | k=1.5 x3 20% 0% net 20% d4
+teardown 1.00 | static 10% 5% net 5% d5 | k=1.5 100% 32% net 68% d1 | k=2 72% 17% net 54% d2 | k=3 10% 0% net 10% d2 | E-div .05 99% 1% net 98% d3 | E-div .01 97% 0% net 97% d3 | k=1.5 x3 68% 0% net 68% d3
+
+0.10 static 0% (0% to 0%) chance 2% (0% to 5%)
+0.10 k=1.5 10% (4% to 17%) chance 20% (6% to 37%)
+0.10 k=2 -0% (-2% to 1%) chance 12% (0% to 27%)
+0.10 k=3 0% (0% to 1%) chance 3% (0% to 9%)
+0.10 E-div .05 29% (16% to 42%) chance 1% (0% to 3%)
+0.10 E-div .01 14% (6% to 23%) chance 0% (0% to 0%)
+0.10 k=1.5 x3 1% (0% to 2%) chance 0% (0% to 0%)
+0.10 E-div .01 minus k=1.5 4% (-8% to 16%) | chance diff -20% (-37% to -6%) | E.01-x3 13% (5% to 22%)
+0.20 static 2% (0% to 6%) chance 2% (0% to 4%)
+0.20 k=1.5 18% (9% to 29%) chance 21% (6% to 38%)
+0.20 k=2 1% (-1% to 2%) chance 12% (0% to 27%)
+0.20 k=3 0% (0% to 1%) chance 2% (0% to 7%)
+0.20 E-div .05 54% (35% to 73%) chance 2% (0% to 4%)
+0.20 E-div .01 42% (22% to 64%) chance 0% (0% to 0%)
+0.20 k=1.5 x3 2% (0% to 6%) chance 0% (0% to 0%)
+0.20 E-div .01 minus k=1.5 24% (-3% to 52%) | chance diff -21% (-38% to -6%) | E.01-x3 40% (18% to 63%)
+0.50 static 2% (0% to 5%) chance 2% (0% to 4%)
+0.50 k=1.5 61% (47% to 72%) chance 21% (6% to 38%)
+0.50 k=2 6% (2% to 9%) chance 12% (0% to 27%)
+0.50 k=3 2% (0% to 6%) chance 3% (0% to 9%)
+0.50 E-div .05 83% (65% to 95%) chance 1% (0% to 3%)
+0.50 E-div .01 76% (56% to 91%) chance 0% (0% to 0%)
+0.50 k=1.5 x3 14% (9% to 20%) chance 0% (0% to 0%)
+0.50 E-div .01 minus k=1.5 15% (4% to 24%) | chance diff -21% (-38% to -6%) | E.01-x3 61% (40% to 79%)
+1.00 static 19% (0% to 41%) chance 3% (0% to 6%)
+1.00 k=1.5 78% (60% to 94%) chance 20% (6% to 38%)
+1.00 k=2 52% (38% to 65%) chance 12% (0% to 26%)
+1.00 k=3 6% (1% to 12%) chance 3% (0% to 10%)
+1.00 E-div .05 91% (77% to 99%) chance 2% (0% to 4%)
+1.00 E-div .01 90% (72% to 100%) chance 0% (0% to 0%)
+1.00 k=1.5 x3 70% (53% to 86%) chance 0% (0% to 0%)
+1.00 E-div .01 minus k=1.5 11% (-4% to 28%) | chance diff -20% (-38% to -6%) | E.01-x3 20% (5% to 36%)
