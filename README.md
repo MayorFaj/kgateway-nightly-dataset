@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23539157.svg)](https://doi.org/10.5281/zenodo.23539157)
 
-Dataset, collection tool and controlled experiment for kgateway's nightly control-plane scale tests. It accompanies the industry paper *"The Gate Passed, the Numbers Did Not: Lessons from Nightly Control-Plane Performance Testing of a Kubernetes Gateway API Implementation"* (M. Fajobi, under submission).
+Dataset, collection tool and controlled experiment for kgateway's nightly control-plane scale tests. It accompanies the industry paper *"The Gate Passed, the Numbers Did Not: Lessons from Nightly Control-Plane Performance Testing of a Kubernetes Gateway API Implementation"* (M. Fajobi, accepted at ICSE 2027, Software Engineering in Practice track).
 
 ## Contents
 
